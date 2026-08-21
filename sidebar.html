@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Sidebar</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-white">
+    <!-- Main Page -->
+    <div class="min-h-screen relative">
+      <!-- Open Button -->
+      <div class="flex flex-col items-center justify-center min-h-screen">
+        <h1 class="text-3xl text-gray-600 mb-2">Sidebar</h1>
+
+        <button
+          onclick="openSidebar()"
+          class="px-7 py-3 text-white rounded-md bg-blue-600 hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-500 transition duration-300"
+        >
+          Open Sidebar
+        </button>
+      </div>
+
+      <!-- Overlay -->
+      <div
+        id="overlay"
+        onclick="closeSidebar()"
+        class="hidden fixed inset-0 bg-black/30 z-10"
+      ></div>
+
+      <!-- Sidebar -->
+      <div
+        id="sidebar"
+        class="hidden fixed top-0 left-0 w-52 h-screen bg-white z-20 rounded-r-xl shadow-lg p-5"
+      >
+        <!-- Close Button -->
+        <div
+          onclick="closeSidebar()"
+          class="items-right text-gray-500 text-lg cursor-pointer hover:text-red-500 transition"
+        >
+          <img class="w-6 h-6" src="./close_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg" alt="close-icon">
+        </div>
+
+        <!-- Sidebar Heading -->
+        <h2 class="font-bold text-sm mt-7 mb-4">Sidebar</h2>
+
+        <!-- Links -->
+        <button
+          onclick="closeSidebar()"
+          class="w-full py-2 mb-1 border border-blue-500 text-blue-500 rounded-sm hover:text-white hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-500 transition duration-300"
+        >
+          Link 1
+        </button>
+
+        <button
+          onclick="closeSidebar()"
+          class="w-full py-2 mb-1 border border-blue-500 text-blue-500 rounded-sm hover:text-white hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-500 transition duration-300"
+        >
+          Link 2
+        </button>
+
+        <button
+          onclick="closeSidebar()"
+          class="w-full py-2 mb-1 border border-blue-500 text-blue-500 rounded-sm hover:text-white hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-500 transition duration-300"
+        >
+          Link 3
+        </button>
+
+        <button
+          onclick="closeSidebar()"
+          class="w-full py-2 mb-1 border border-blue-500 text-blue-500 rounded-sm hover:text-white hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-500 transition duration-300"
+        >
+          Link 4
+        </button>
+
+        <button
+          onclick="closeSidebar()"
+          class="w-full py-2 mb-1 border border-blue-500 text-blue-500 rounded-sm hover:text-white hover:bg-gradient-to-r hover:from-blue-600 hover:to-indigo-500 transition duration-300"
+        >
+          Link 5
+        </button>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+      function openSidebar() {
+        document.getElementById("sidebar").style.display = "block";
+        document.getElementById("overlay").style.display = "block";
+      }
+
+      function closeSidebar() {
+        document.getElementById("sidebar").style.display = "none";
+        document.getElementById("overlay").style.display = "none";
+      }
+    </script>
+  </body>
+</html>

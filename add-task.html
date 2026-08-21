@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" id="inputvalue">
+    <button onclick="task()">add task</button>
+    <ul id="name">
+
+    </ul>
+
+    <script>
+        let inputvalue = document.getElementById("inputvalue")
+        let name = document.getElementById("name")
+        let tasklist = []
+
+        function task() {
+            tasklist.push(inputvalue.value)
+            render()
+            inputvalue = ""
+        }
+
+
+        function render() {
+            name.innerHTML = tasklist.map(items => `<li>${items}</li>`)
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>

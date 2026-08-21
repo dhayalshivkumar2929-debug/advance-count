@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>advance count</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <section class="min-h-[100vh] flex items-center justify-center px-5">
+        <div class="max-w-[1440px] w-full mx-auto flex justify-center">
+            <div class="w-[460px] h-auto flex flex-col items-center justify-center ">
+                <div class="max-w-[370px] h-[44px] pb-[43px] ">
+                    <h1 class="font-normal text-4xl leading-[100%] text-[#808080] ">Advance Counter app</h1>
+                </div>
+                <div class="text-center rounded-[20px] bg-white w-[100%] shadow-[0px_11px_44px_-10px_#00000040]">
+                    <h2 id="num" class="font-normal text-4xl leading-[100%] text-center text-black pb-[35px] pt-[57px]">
+                        0</h2>
+                    <div class="flex items-center gap-2 justify-center">
+                        <button onclick="addOne()"
+                            class="border border-[#128DFF] rounded-[4px] font-semibold text-base leading-[100%] text-center px-[35px] py-[13px] text-[#128DFF] cursor-pointer">add
+                            one</button>
+                        <button onclick="saveValue()"
+                            class="bg-[linear-gradient(97.42deg,#128DFF_-4.95%,#1444EF_109.04%)] rounded-[4px] font-semibold text-base leading-[100%] text-center px-[50px] py-[13px] text-white cursor-pointer">save</button>
+                    </div>
+                    <p class="font-normal text-base leading-[100%] text-center pt-9 pb-[14px] text-black/50">Previous
+                        values</p>
+                    <div id="savedValues"
+                        class="font-normal text-base leading-[100%] text-center pb-[34px] w-auto text-black"></div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let num = 0;
+        let savedArray = [];
+
+        function addOne() {
+            num++;
+            document.getElementById("num").innerHTML = num;
+        }
+
+        function saveValue() {
+            savedArray.push(num);
+
+            document.getElementById("savedValues").innerHTML = savedArray.join(",");
+        }
+    </script>
+</body>
+
+</html>
